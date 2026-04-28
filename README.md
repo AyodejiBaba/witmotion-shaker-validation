@@ -1,22 +1,36 @@
-Test ID: T001
+# WitMotion Shaker Vibration Validation
 
-Input Signal Level:
-- Signal source: Audacity generated sine wave
-- Frequency: 70 Hz
-- Audacity playback volume: 70%
-- PC/system volume: 100%
-- Amplifier volume: 50%
+## Overview
+This project measures vibration input from a shaker using a WitMotion WT901C sensor and validates signal quality for energy harvesting experiments.
 
-Measurement Setup:
-- Sensor: WitMotion WT901C (RS485)
-- Mounting: Rigidly fixed to shaker surface
-- Sampling: ~100–200 Hz (sensor-limited)
+## Key Results
+- Noise floor: ~0.001 g
+- 50 Hz vibration: ~0.02 g
+- Signal-to-noise ratio: ~16×
 
-Test Duration:
-- 60 seconds per test
+## Hardware Setup
+- WitMotion WT901C (RS485)
+- Waveshare USB–RS485 adapter
+- External 5V power
+- Shaker system
 
-Recorded Outputs:
-- Acceleration (g)
-- Acceleration (m/s²)
-- Peak amplitude (g)
-- RMS amplitude (g)
+## Software
+- Python (pyserial)
+- Custom decoder for WitMotion protocol
+
+## Example Output
+Ax=0.02 g | Ay=0.01 g | Az=1.00 g
+
+
+## Data
+See `/data` folder for raw logs.
+
+## Docs
+See `/docs` for experiment details.
+
+## Key Findings
+
+- Sensor noise floor ≈ 0.001 g
+- 50 Hz excitation produces ≈ 0.02 g vibration
+- Signal clearly distinguishable from noise
+- Measurement setup validated for further experiments
