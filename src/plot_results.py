@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-DATA_FILE = "50Hz_60s.csv"
+DATA_FILE = "50Hz_60s_2.csv"
 
 TIME_PLOT_FILE = "50Hz_acceleration_time.png"
 FFT_PLOT_FILE = "50Hz_fft.png"

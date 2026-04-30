@@ -11,7 +11,7 @@ PORT = "/dev/tty.usbmodem5AAB0182251"
 BAUD = 9600
 
 TEST_DURATION = 60  # seconds
-CSV_FILE = "witmotion_acceleration_no_vibration_50Hz_60s_log.csv"
+CSV_FILE = "50Hz_60s.csv"
 
 G_TO_MS2 = 9.80665
 
